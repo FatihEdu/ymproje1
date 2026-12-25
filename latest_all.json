@@ -1,7 +1,7 @@
 {
   "rev": 1,
-  "scheduledFor": "2026-12-25T05:07:00+03:00",
-  "runStartedAt": "2026-12-25T05:58:45+03:00",
+  "scheduledFor": "2026-12-25T13:07:00+03:00",
+  "runStartedAt": "2026-12-25T13:13:21+03:00",
   "timezone": "Europe/Istanbul",
   "results": [
     {
@@ -12,233 +12,233 @@
         "sourceUrl": "https://customers.garantibbva.com.tr/digital-public/currency-convertor-public/v2/currency-convertor/currency-list-detail"
       },
       "ok": true,
-      "scrapedAt": "2026-12-25T02:58:46.993Z",
-      "providerUpdatedAt": "2026-12-25T05:31:57+03:00",
-      "providerFingerprint": "1b4576cd7a79bef842c346c13ab0ae2b0b87f9eeac7821a97a8498d32fb08077",
+      "scrapedAt": "2026-12-25T10:13:22.786Z",
+      "providerUpdatedAt": "2026-12-25T13:12:17+03:00",
+      "providerFingerprint": "7d5f49332044a78af53c46fbbdddf66102779d32144572c463ab3d6a98168580",
       "sourceUrl": "https://customers.garantibbva.com.tr/digital-public/currency-convertor-public/v2/currency-convertor/currency-list-detail",
       "data": {
         "USD/TL": {
-          "buy": 50.329,
-          "sell": 52.329,
+          "buy": 50.688,
+          "sell": 52.038,
           "description": "Amerikan Doları",
-          "changeRatio": 0,
+          "changeRatio": 0.07,
           "flagCode": "us/tr"
         },
         "TL/USD": {
-          "buy": 0.019109862600087905,
-          "sell": 0.019869260267440243,
+          "buy": 0.019216726238518007,
+          "sell": 0.019728535353535352,
           "description": "Türk Lirası",
-          "changeRatio": 0.04,
+          "changeRatio": -0.05,
           "flagCode": "tr/us"
         },
         "XPD/TL": {
-          "buy": 1502.879,
-          "sell": 1615.5639999999999,
+          "buy": 1519.307,
+          "sell": 1590.239,
           "description": "Paladyum",
-          "changeRatio": 0,
+          "changeRatio": -0.28,
           "flagCode": "xpd/tr"
         },
         "TL/XPD": {
-          "buy": 0.0006189788829164305,
-          "sell": 0.0006653895623000921,
+          "buy": 0.0006288362944186377,
+          "sell": 0.0006581948217180596,
           "description": "Türk Lirası",
-          "changeRatio": 0.13,
+          "changeRatio": 0.34,
           "flagCode": "tr/xpd"
         },
         "XPT/TL": {
-          "buy": 2224.936,
-          "sell": 2391.76,
+          "buy": 2249.256,
+          "sell": 2354.267,
           "description": "Platin",
-          "changeRatio": 0,
+          "changeRatio": -0.28,
           "flagCode": "xpt/tr"
         },
         "TL/XPT": {
-          "buy": 0.00041810215071746325,
-          "sell": 0.0004494511302797024,
+          "buy": 0.0004247606579882401,
+          "sell": 0.00044459145601923484,
           "description": "Türk Lirası",
-          "changeRatio": 0.13,
+          "changeRatio": 0.34,
           "flagCode": "tr/xpt"
         },
         "EUR/TL": {
-          "buy": 53.834,
-          "sell": 55.973,
+          "buy": 54.229,
+          "sell": 55.673,
           "description": "Avrupa Para Birimi",
-          "changeRatio": -0.07,
+          "changeRatio": 0.02,
           "flagCode": "eu/tr"
         },
         "TL/EUR": {
-          "buy": 0.017865756704125203,
-          "sell": 0.01857562135453431,
+          "buy": 0.0179620282722325,
+          "sell": 0.01844031791108079,
           "description": "Türk Lirası",
-          "changeRatio": 0.11,
+          "changeRatio": 0,
           "flagCode": "tr/eu"
         },
         "GMS/TL": {
-          "buy": 66.567,
-          "sell": 74.148,
+          "buy": 68.925,
+          "sell": 71.726,
           "description": "Gümüş (Gram)",
-          "changeRatio": 0,
+          "changeRatio": -0.04,
           "flagCode": "gms/tr"
         },
         "TL/GMS": {
-          "buy": 0.013486540432648218,
-          "sell": 0.015022458575570479,
+          "buy": 0.013941945737947188,
+          "sell": 0.014508523757707654,
           "description": "Türk Lirası",
-          "changeRatio": 0.29,
+          "changeRatio": 0.08,
           "flagCode": "tr/gms"
         },
         "ALT/TL": {
-          "buy": 5826.232,
-          "sell": 6234.829,
+          "buy": 5941.914,
+          "sell": 6124.13,
           "description": "Altın (Gram)",
-          "changeRatio": 0.08,
+          "changeRatio": 0.12,
           "flagCode": "au/tr"
         },
         "TL/ALT": {
-          "buy": 0.00016038932262616988,
-          "sell": 0.00017163751803910313,
+          "buy": 0.0001632884997542508,
+          "sell": 0.00016829593965850061,
           "description": "Türk Lirası",
-          "changeRatio": 0.04,
+          "changeRatio": -0.1,
           "flagCode": "tr/au"
         },
         "GBP/TL": {
-          "buy": 64.328,
-          "sell": 66.884,
+          "buy": 64.86,
+          "sell": 66.588,
           "description": "İngiliz Sterlini",
-          "changeRatio": -0.08,
+          "changeRatio": 0.1,
           "flagCode": "uk/tr"
         },
         "TL/GBP": {
-          "buy": 0.014951258895999043,
-          "sell": 0.015545330182813082,
+          "buy": 0.015017720910674598,
+          "sell": 0.015417823003391921,
           "description": "Türk Lirası",
-          "changeRatio": 0.12,
+          "changeRatio": -0.08,
           "flagCode": "tr/uk"
         },
         "CHF/TL": {
-          "buy": 58.312,
-          "sell": 60.629,
+          "buy": 58.738,
+          "sell": 60.302,
           "description": "İsviçre Frangı",
-          "changeRatio": -0.07,
+          "changeRatio": 0.01,
           "flagCode": "ch/tr"
         },
         "TL/CHF": {
-          "buy": 0.016493757112932755,
-          "sell": 0.01714912882425573,
+          "buy": 0.016583197903883785,
+          "sell": 0.01702475399230481,
           "description": "Türk Lirası",
-          "changeRatio": 0.11,
+          "changeRatio": 0.01,
           "flagCode": "tr/ch"
         },
         "AUD/TL": {
-          "buy": 32.799,
-          "sell": 34.103,
+          "buy": 33.066,
+          "sell": 33.947,
           "description": "Avustralya Doları",
-          "changeRatio": 0.04,
+          "changeRatio": 0.21,
           "flagCode": "aus/tr"
         },
         "TL/AUD": {
-          "buy": 0.029322933466263964,
-          "sell": 0.03048873441263453,
+          "buy": 0.029457684036881017,
+          "sell": 0.03024254521260509,
           "description": "Türk Lirası",
-          "changeRatio": 0,
+          "changeRatio": -0.19,
           "flagCode": "tr/aus"
         },
         "CAD/TL": {
-          "buy": 35.104,
-          "sell": 36.499,
+          "buy": 35.342,
+          "sell": 36.284,
           "description": "Kanada Doları",
-          "changeRatio": 0.07,
+          "changeRatio": 0.1,
           "flagCode": "ca/tr"
         },
         "TL/CAD": {
-          "buy": 0.027398010904408337,
-          "sell": 0.028486782133090246,
+          "buy": 0.027560357182229083,
+          "sell": 0.028294946522551073,
           "description": "Türk Lirası",
-          "changeRatio": -0.03,
+          "changeRatio": -0.09,
           "flagCode": "tr/ca"
         },
         "CNY/TL": {
-          "buy": 7.3678,
-          "sell": 8.0124,
+          "buy": 7.4164,
+          "sell": 7.9635,
           "description": "Çin Yuanı",
           "changeRatio": 0.01,
           "flagCode": "cn/tr"
         },
         "TL/CNY": {
-          "buy": 0.12480654984773602,
-          "sell": 0.13572572545400255,
+          "buy": 0.12557292647705154,
+          "sell": 0.13483630872121244,
           "description": "Türk Lirası",
-          "changeRatio": 0.17,
+          "changeRatio": 0.12,
           "flagCode": "tr/cn"
         },
         "DKK/TL": {
-          "buy": 7.2088,
-          "sell": 7.4952,
+          "buy": 7.2576,
+          "sell": 7.4509,
           "description": "Danimarka Kronu",
-          "changeRatio": 0.01,
+          "changeRatio": 0.04,
           "flagCode": "dk/tr"
         },
         "TL/DKK": {
-          "buy": 0.13341872131497493,
-          "sell": 0.13871934302519143,
+          "buy": 0.1342119743923553,
+          "sell": 0.13778659611992944,
           "description": "Türk Lirası",
-          "changeRatio": 0.03,
+          "changeRatio": -0.02,
           "flagCode": "tr/dk"
         },
         "JPY/TL": {
-          "buy": 31.085,
-          "sell": 32.321,
+          "buy": 31.325,
+          "sell": 32.159,
           "description": "Japon Yeni (100)",
-          "changeRatio": 0.03,
+          "changeRatio": 0.15,
           "flagCode": "jp/tr"
         },
         "TL/JPY": {
-          "buy": 0.030939636768664337,
-          "sell": 0.03216985684413704,
+          "buy": 0.03109549426288131,
+          "sell": 0.03192338387869114,
           "description": "Türk Lirası",
-          "changeRatio": 0.01,
+          "changeRatio": -0.13,
           "flagCode": "tr/jp"
         },
         "NOK/TL": {
-          "buy": 5.0636,
-          "sell": 5.2648,
+          "buy": 5.0957,
+          "sell": 5.2314,
           "description": "Norveç Kronu",
-          "changeRatio": 0.02,
+          "changeRatio": 0.01,
           "flagCode": "no/tr"
         },
         "TL/NOK": {
-          "buy": 0.18994073848959125,
-          "sell": 0.19748795323485266,
+          "buy": 0.19115341973467906,
+          "sell": 0.19624389190886435,
           "description": "Türk Lirası",
-          "changeRatio": 0.02,
+          "changeRatio": 0.01,
           "flagCode": "tr/no"
         },
         "SAR/TL": {
-          "buy": 13.361,
-          "sell": 14.004,
+          "buy": 13.456,
+          "sell": 13.925,
           "description": "Suudi Arabistan Riyali",
-          "changeRatio": 0.03,
+          "changeRatio": 0.09,
           "flagCode": "sa/tr"
         },
         "TL/SAR": {
-          "buy": 0.07140816909454442,
-          "sell": 0.0748446972531996,
+          "buy": 0.0718132854578097,
+          "sell": 0.07431629013079667,
           "description": "Türk Lirası",
-          "changeRatio": 0.02,
+          "changeRatio": -0.06,
           "flagCode": "tr/sa"
         },
         "SEK/TL": {
-          "buy": 4.7948,
-          "sell": 4.9853,
+          "buy": 4.8307,
+          "sell": 4.9594,
           "description": "İsveç Kronu",
-          "changeRatio": -0.06,
+          "changeRatio": 0.05,
           "flagCode": "se/tr"
         },
         "TL/SEK": {
-          "buy": 0.20058973381742323,
-          "sell": 0.20855927254525736,
+          "buy": 0.20163729483405252,
+          "sell": 0.20700933612105904,
           "description": "Türk Lirası",
-          "changeRatio": 0.09,
+          "changeRatio": -0.03,
           "flagCode": "tr/se"
         },
         "XPT/USD": {
@@ -476,74 +476,74 @@
         "sourceUrl": "https://www.kuveytturk.com.tr/ck0d84?B83A1EF44DD940F2FEC85646BDB25EA0"
       },
       "ok": true,
-      "scrapedAt": "2026-12-25T02:58:48.100Z",
+      "scrapedAt": "2026-12-25T10:13:23.702Z",
       "providerUpdatedAt": null,
-      "providerFingerprint": "b0dec8c2e468d8987edd1313be74cb392c93cf35c8bceef5e5bc8f911d09a015",
+      "providerFingerprint": "3f6ed911c33e687324c3952f736a42370cbd844883ae273b2f9580f9a45798a6",
       "sourceUrl": "https://www.kuveytturk.com.tr/ck0d84?B83A1EF44DD940F2FEC85646BDB25EA0",
       "data": {
         "USD": {
-          "buy": 50.56052,
-          "sell": 52.16746,
+          "buy": 50.97862,
+          "sell": 51.9617,
           "description": "Amerikan Doları",
           "title": "USD",
-          "changeRate": 0.6079779434666334,
+          "changeRate": 0.2111578272170077,
           "changeRateNegative": false
         },
         "EUR": {
-          "buy": 54.09319,
-          "sell": 55.84109,
+          "buy": 54.59289,
+          "sell": 55.64567,
           "description": "Euro",
           "title": "EUR",
-          "changeRate": 0.775363214642461,
+          "changeRate": 0.42269242187309664,
           "changeRateNegative": false
         },
         "ALT (gr)": {
-          "buy": 5706.95513,
-          "sell": 6201.78551,
+          "buy": 5843.75779,
+          "sell": 5999.5434,
           "description": "Altın",
           "title": "ALT (gr)",
-          "changeRate": 2.4826622570563397,
-          "changeRateNegative": false
+          "changeRate": -0.859328500260973,
+          "changeRateNegative": true
         },
         "GMS (gr)": {
-          "buy": 66.62377,
-          "sell": 73.33717,
+          "buy": 69.03745,
+          "sell": 70.87788,
           "description": "Gümüş",
           "title": "GMS (gr)",
-          "changeRate": 2.8901115335932204,
-          "changeRateNegative": false
+          "changeRate": -0.5602073482705124,
+          "changeRateNegative": true
         },
         "PLT (gr)": {
-          "buy": 2238.30535,
-          "sell": 2348.67998,
+          "buy": 2256.23379,
+          "sell": 2320.30534,
           "description": "Platin",
           "title": "PLT (gr)",
-          "changeRate": 1.056426216655285,
-          "changeRateNegative": false
+          "changeRate": -0.16444667279820116,
+          "changeRateNegative": true
         },
         "PLD (gr)": {
-          "buy": 1515.15616,
-          "sell": 1583.34488,
+          "buy": 1524.02701,
+          "sell": 1567.30566,
           "description": "Paladyum",
           "title": "PLD (gr)",
-          "changeRate": 0.481821841368292,
-          "changeRateNegative": false
+          "changeRate": -0.5360549755349914,
+          "changeRateNegative": true
         },
         "ZCeyrek": {
-          "buy": 9305.21942,
-          "sell": 10113.59983,
+          "buy": 9421.46195,
+          "sell": 9769.22431,
           "description": "Çeyrek Altın (22 ayar)",
           "title": "Çeyrek",
-          "changeRate": 2.252021754061376,
-          "changeRateNegative": false
+          "changeRate": -1.2297348661831289,
+          "changeRateNegative": true
         },
         "EUR/USD": {
-          "buy": 1.06634,
-          "sell": 1.07395,
+          "buy": 1.06768,
+          "sell": 1.0741,
           "description": "EUR/USD",
           "title": "EUR/USD",
-          "changeRate": -0.040308595104849215,
-          "changeRateNegative": true
+          "changeRate": 0.08530423615212276,
+          "changeRateNegative": false
         }
       },
       "noChange": false
@@ -556,7 +556,7 @@
         "sourceUrl": "https://www.yapikredi.com.tr/_ajaxproxy/general.aspx/LoadMainCurrencies"
       },
       "ok": false,
-      "scrapedAt": "2026-12-25T02:58:49.744Z",
+      "scrapedAt": "2026-12-25T10:13:25.880Z",
       "providerUpdatedAt": null,
       "error": {
         "message": "HTTP 404 for https://www.yapikredi.com.tr/_ajaxproxy/general.aspx/LoadMainCurrencies"
