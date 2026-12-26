@@ -1,7 +1,7 @@
 {
   "rev": 1,
-  "scheduledFor": "2026-12-26T05:07:00+03:00",
-  "runStartedAt": "2026-12-26T05:53:29+03:00",
+  "scheduledFor": "2026-12-26T12:07:00+03:00",
+  "runStartedAt": "2026-12-26T12:42:47+03:00",
   "timezone": "Europe/Istanbul",
   "results": [
     {
@@ -12,7 +12,7 @@
         "sourceUrl": "https://customers.garantibbva.com.tr/digital-public/currency-convertor-public/v2/currency-convertor/currency-list-detail"
       },
       "ok": true,
-      "scrapedAt": "2026-12-26T02:53:30.721Z",
+      "scrapedAt": "2026-12-26T09:42:49.306Z",
       "providerUpdatedAt": "2026-12-25T18:01:02+03:00",
       "providerFingerprint": "641daafeb3599d77124c1e979ec46062724e711a5d064e2b3239f0594c415b8f",
       "sourceUrl": "https://customers.garantibbva.com.tr/digital-public/currency-convertor-public/v2/currency-convertor/currency-list-detail",
@@ -476,65 +476,65 @@
         "sourceUrl": "https://www.kuveytturk.com.tr/ck0d84?B83A1EF44DD940F2FEC85646BDB25EA0"
       },
       "ok": true,
-      "scrapedAt": "2026-12-26T02:53:32.307Z",
+      "scrapedAt": "2026-12-26T09:42:50.567Z",
       "providerUpdatedAt": null,
-      "providerFingerprint": "8da0d90e0e1f0571ccb0688af75040c95a6657792f2f2889f48efe585f4712d1",
+      "providerFingerprint": "511479f87c4388e5770919346f04cb146e3c79964123026717131b6afa200aa8",
       "sourceUrl": "https://www.kuveytturk.com.tr/ck0d84?B83A1EF44DD940F2FEC85646BDB25EA0",
       "data": {
         "USD": {
-          "buy": 49.68663,
-          "sell": 52.05954,
+          "buy": 49.63061,
+          "sell": 52.00084,
           "description": "Amerikan Doları",
           "title": "USD",
-          "changeRate": 0.22524890003453815,
+          "changeRate": 0.11223940916250918,
           "changeRateNegative": false
         },
         "EUR": {
-          "buy": 53.3489,
-          "sell": 55.89671,
+          "buy": 53.28874,
+          "sell": 55.83368,
           "description": "Euro",
           "title": "EUR",
-          "changeRate": 0.42984346934921763,
+          "changeRate": 0.3165972150728375,
           "changeRateNegative": false
         },
         "ALT (gr)": {
-          "buy": 5680.8171,
-          "sell": 6221.27539,
+          "buy": 5674.41142,
+          "sell": 6214.26029,
           "description": "Altın",
           "title": "ALT (gr)",
-          "changeRate": 3.7343093462149515,
+          "changeRate": 3.6173387079010872,
           "changeRateNegative": false
         },
         "GMS (gr)": {
-          "buy": 65.61077,
-          "sell": 71.97388,
+          "buy": 65.53679,
+          "sell": 71.89273,
           "description": "Gümüş",
           "title": "GMS (gr)",
-          "changeRate": 1.5838147613071356,
+          "changeRate": 1.4692797860094293,
           "changeRateNegative": false
         },
         "PLT (gr)": {
-          "buy": 2162.64109,
-          "sell": 2369.37258,
+          "buy": 2160.20257,
+          "sell": 2366.70095,
           "description": "Platin",
           "title": "PLT (gr)",
-          "changeRate": 2.1524896154868793,
+          "changeRate": 2.037305681083695,
           "changeRateNegative": false
         },
         "PLD (gr)": {
-          "buy": 1454.19657,
-          "sell": 1593.87394,
+          "buy": 1452.55685,
+          "sell": 1592.07672,
           "description": "Paladyum",
           "title": "PLD (gr)",
-          "changeRate": 1.733055629060062,
+          "changeRate": 1.6183434942737567,
           "changeRateNegative": false
         },
         "ZCeyrek": {
-          "buy": 9463.73407,
-          "sell": 10335.07531,
+          "buy": 9453.06278,
+          "sell": 10323.4215,
           "description": "Çeyrek Altın (22 ayar)",
           "title": "Çeyrek",
-          "changeRate": 5.83145261494522,
+          "changeRate": 5.712117283193431,
           "changeRateNegative": false
         },
         "EUR/USD": {
@@ -546,7 +546,7 @@
           "changeRateNegative": true
         }
       },
-      "noChange": true
+      "noChange": false
     },
     {
       "meta": {
@@ -556,7 +556,7 @@
         "sourceUrl": "https://www.yapikredi.com.tr/_ajaxproxy/general.aspx/LoadMainCurrencies"
       },
       "ok": false,
-      "scrapedAt": "2026-12-26T02:53:34.375Z",
+      "scrapedAt": "2026-12-26T09:42:52.907Z",
       "providerUpdatedAt": null,
       "error": {
         "message": "HTTP 404 for https://www.yapikredi.com.tr/_ajaxproxy/general.aspx/LoadMainCurrencies"
