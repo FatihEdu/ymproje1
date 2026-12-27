@@ -1,7 +1,7 @@
 {
   "rev": 1,
-  "scheduledFor": "2026-12-27T03:07:00+03:00",
-  "runStartedAt": "2026-12-27T03:33:40+03:00",
+  "scheduledFor": "2026-12-27T09:07:00+03:00",
+  "runStartedAt": "2026-12-27T10:00:28+03:00",
   "timezone": "Europe/Istanbul",
   "results": [
     {
@@ -12,7 +12,7 @@
         "sourceUrl": "https://customers.garantibbva.com.tr/digital-public/currency-convertor-public/v2/currency-convertor/currency-list-detail"
       },
       "ok": true,
-      "scrapedAt": "2026-12-27T00:33:42.014Z",
+      "scrapedAt": "2026-12-27T07:00:31.019Z",
       "providerUpdatedAt": "2026-12-25T18:01:02+03:00",
       "providerFingerprint": "641daafeb3599d77124c1e979ec46062724e711a5d064e2b3239f0594c415b8f",
       "sourceUrl": "https://customers.garantibbva.com.tr/digital-public/currency-convertor-public/v2/currency-convertor/currency-list-detail",
@@ -476,7 +476,7 @@
         "sourceUrl": "https://www.kuveytturk.com.tr/ck0d84?B83A1EF44DD940F2FEC85646BDB25EA0"
       },
       "ok": true,
-      "scrapedAt": "2026-12-27T00:33:43.332Z",
+      "scrapedAt": "2026-12-27T07:00:32.313Z",
       "providerUpdatedAt": null,
       "providerFingerprint": "8da0d90e0e1f0571ccb0688af75040c95a6657792f2f2889f48efe585f4712d1",
       "sourceUrl": "https://www.kuveytturk.com.tr/ck0d84?B83A1EF44DD940F2FEC85646BDB25EA0",
@@ -546,7 +546,7 @@
           "changeRateNegative": true
         }
       },
-      "noChange": false
+      "noChange": true
     },
     {
       "meta": {
@@ -556,10 +556,10 @@
         "sourceUrl": "https://www.yapikredi.com.tr/_ajaxproxy/general.aspx/LoadMainCurrencies"
       },
       "ok": false,
-      "scrapedAt": "2026-12-27T00:33:45.577Z",
+      "scrapedAt": "2026-12-27T07:00:33.779Z",
       "providerUpdatedAt": null,
       "error": {
-        "message": "HTTP 404 for https://www.yapikredi.com.tr/_ajaxproxy/general.aspx/LoadMainCurrencies"
+        "message": "fetch failed"
       },
       "noChange": false
     }
